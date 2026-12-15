@@ -1,9 +1,4 @@
-# Network packet captures
 *.pcap
 *.pcapng
-
-# Capture directories
-captures/
-
-# macOS system files
+captures
 .DS_Store
