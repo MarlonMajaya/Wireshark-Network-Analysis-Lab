@@ -3,8 +3,7 @@
 
 | Field | Details |
 |---|---|
-| Date | March 22, 2026 |
-| Analyst | Lovedip Singh |
+| Analyst | Marlon Majaya |
 | Environment | VirtualBox lab with host-only target network and NAT connectivity for the Kali VM |
 | Classification | Educational — NOT Production |
 
