@@ -1,7 +1,6 @@
 # 📋 Executive Summary — Network Analysis Findings
 
-**Analyst:** Lovedip Singh  
-**Date:** March 22, 2026  
+**Analyst:** Marlon Majaya 
 **Target:** Metasploitable2 (`192.168.56.102`)  
 **Classification:** Educational Lab — Not Production
 
